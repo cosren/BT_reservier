@@ -1,0 +1,477 @@
+---
+mode: rule
+profile:
+  store-selected: true
+  fake-ip: true
+unified-delay: true
+tcp-concurrent: true
+tun:
+  enable: true
+  dns-hijack:
+  - 114.114.114.114
+  - 180.76.76.76
+  - 119.29.29.29
+  - 223.6.6.6
+  - 223.5.5.5
+  - 8.8.8.8
+  - 8.8.4.4
+  - 1.1.1.1
+  - 1.0.0.1
+dns:
+  enable: true
+  ipv6: false
+  use-system-hosts: false
+  use-hosts: true
+  fake-ip-range: 198.18.0.1/16
+  nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+  fallback-filter:
+    geoip: true
+    ipcidr:
+    - 240.0.0.0/4
+    - 0.0.0.0/32
+  fallback:
+  - 223.5.5.5
+  - 119.29.29.29
+  default-nameserver:
+  - 223.5.5.5
+  - 119.29.29.29
+test-url: http://1.1.1.1
+proxies:
+- name: "\U0001F1F8\U0001F1EC 新加坡1"
+  type: hysteria2
+  server: starlink-sg1.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1F8\U0001F1EC 新加坡2"
+  type: hysteria2
+  server: starlink-sg2.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1F8\U0001F1EC 新加坡3"
+  type: hysteria2
+  server: starlink-sg3.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1F8\U0001F1EC 新加坡4"
+  type: hysteria2
+  server: starlink-sg4.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1F8\U0001F1EC 新加坡5"
+  type: hysteria2
+  server: starlink-sg5.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1F8\U0001F1EC 新加坡6"
+  type: hysteria2
+  server: starlink-sg6.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1F8\U0001F1EC 新加坡7"
+  type: trojan
+  server: starlink-sg1.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 20000
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1F8\U0001F1EC 新加坡8"
+  type: trojan
+  server: starlink-sg2.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 20000
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1F8\U0001F1EC 新加坡9"
+  type: trojan
+  server: starlink-sg3.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 20001
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1F8\U0001F1EC 新加坡10"
+  type: trojan
+  server: starlink-sg4.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 20000
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1F8\U0001F1EC 新加坡11"
+  type: trojan
+  server: starlink-sg5.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 20001
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1F8\U0001F1EC 新加坡12"
+  type: trojan
+  server: starlink-sg6.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 20000
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1EF\U0001F1F5 日本1"
+  type: hysteria2
+  server: starlink-jp1.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1EF\U0001F1F5 日本2"
+  type: hysteria2
+  server: starlink-jp2.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1EF\U0001F1F5 日本3"
+  type: hysteria2
+  server: starlink-jp3.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1EF\U0001F1F5 日本4"
+  type: hysteria2
+  server: starlink-jp4.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1EF\U0001F1F5 日本5"
+  type: hysteria2
+  server: starlink-jp5.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1EF\U0001F1F5 日本6"
+  type: hysteria2
+  server: starlink-jp6.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1EF\U0001F1F5 日本7"
+  type: trojan
+  server: starlink-jp1.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 20001
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1EF\U0001F1F5 日本8"
+  type: trojan
+  server: starlink-jp2.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 20000
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1EF\U0001F1F5 日本9"
+  type: trojan
+  server: starlink-jp3.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 20001
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1EF\U0001F1F5 日本10"
+  type: trojan
+  server: starlink-jp4.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 20000
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1EF\U0001F1F5 日本11"
+  type: trojan
+  server: starlink-jp5.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 20001
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1EF\U0001F1F5 日本12"
+  type: trojan
+  server: starlink-jp6.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 20000
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1FA\U0001F1F8 美国1"
+  type: hysteria2
+  server: starlink-us1.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1FA\U0001F1F8 美国2"
+  type: hysteria2
+  server: starlink-us2.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1FA\U0001F1F8 美国3"
+  type: hysteria2
+  server: starlink-us3.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1FA\U0001F1F8 美国4"
+  type: hysteria2
+  server: starlink-us4.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1FA\U0001F1F8 美国5"
+  type: hysteria2
+  server: starlink-us5.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1FA\U0001F1F8 美国6"
+  type: hysteria2
+  server: starlink-us6.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1FA\U0001F1F8 美国7"
+  type: hysteria2
+  server: starlink-us7.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1FA\U0001F1F8 美国8"
+  type: hysteria2
+  server: starlink-us8.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1FA\U0001F1F8 美国9"
+  type: trojan
+  server: starlink-us1.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 20000
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1FA\U0001F1F8 美国10"
+  type: trojan
+  server: starlink-us2.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1FA\U0001F1F8 美国11"
+  type: trojan
+  server: starlink-us3.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1FA\U0001F1F8 美国12"
+  type: trojan
+  server: starlink-us4.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1FA\U0001F1F8 美国13"
+  type: trojan
+  server: starlink-us5.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 20000
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1FA\U0001F1F8 美国14"
+  type: trojan
+  server: starlink-us6.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1FA\U0001F1F8 美国15"
+  type: trojan
+  server: starlink-us7.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+- name: "\U0001F1FA\U0001F1F8 美国16"
+  type: trojan
+  server: starlink-us8.2513142.xyz
+  password: pro@-0PBVRzjsI5Qt3i1Xsm7osVC
+  port: 443
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+  udp: true
+proxy-groups:
+- name: "✨ 星链Starlink"
+  type: select
+  proxies:
+  - "\U0001F680 高速优选"
+  - "\U0001F4A0 最低延迟"
+  - "\U0001F1F8\U0001F1EC 新加坡1"
+  - "\U0001F1F8\U0001F1EC 新加坡2"
+  - "\U0001F1F8\U0001F1EC 新加坡3"
+  - "\U0001F1F8\U0001F1EC 新加坡4"
+  - "\U0001F1F8\U0001F1EC 新加坡5"
+  - "\U0001F1F8\U0001F1EC 新加坡6"
+  - "\U0001F1F8\U0001F1EC 新加坡7"
+  - "\U0001F1F8\U0001F1EC 新加坡8"
+  - "\U0001F1F8\U0001F1EC 新加坡9"
+  - "\U0001F1F8\U0001F1EC 新加坡10"
+  - "\U0001F1F8\U0001F1EC 新加坡11"
+  - "\U0001F1F8\U0001F1EC 新加坡12"
+  - "\U0001F1EF\U0001F1F5 日本1"
+  - "\U0001F1EF\U0001F1F5 日本2"
+  - "\U0001F1EF\U0001F1F5 日本3"
+  - "\U0001F1EF\U0001F1F5 日本4"
+  - "\U0001F1EF\U0001F1F5 日本5"
+  - "\U0001F1EF\U0001F1F5 日本6"
+  - "\U0001F1EF\U0001F1F5 日本7"
+  - "\U0001F1EF\U0001F1F5 日本8"
+  - "\U0001F1EF\U0001F1F5 日本9"
+  - "\U0001F1EF\U0001F1F5 日本10"
+  - "\U0001F1EF\U0001F1F5 日本11"
+  - "\U0001F1EF\U0001F1F5 日本12"
+  - "\U0001F1FA\U0001F1F8 美国1"
+  - "\U0001F1FA\U0001F1F8 美国2"
+  - "\U0001F1FA\U0001F1F8 美国3"
+  - "\U0001F1FA\U0001F1F8 美国4"
+  - "\U0001F1FA\U0001F1F8 美国5"
+  - "\U0001F1FA\U0001F1F8 美国6"
+  - "\U0001F1FA\U0001F1F8 美国7"
+  - "\U0001F1FA\U0001F1F8 美国8"
+  - "\U0001F1FA\U0001F1F8 美国9"
+  - "\U0001F1FA\U0001F1F8 美国10"
+  - "\U0001F1FA\U0001F1F8 美国11"
+  - "\U0001F1FA\U0001F1F8 美国12"
+  - "\U0001F1FA\U0001F1F8 美国13"
+  - "\U0001F1FA\U0001F1F8 美国14"
+  - "\U0001F1FA\U0001F1F8 美国15"
+  - "\U0001F1FA\U0001F1F8 美国16"
+- name: "\U0001F680 高速优选"
+  type: url-test
+  proxies:
+  - "\U0001F1FA\U0001F1F8 美国1"
+  - "\U0001F1FA\U0001F1F8 美国2"
+  - "\U0001F1FA\U0001F1F8 美国3"
+  - "\U0001F1FA\U0001F1F8 美国4"
+  - "\U0001F1FA\U0001F1F8 美国5"
+  - "\U0001F1FA\U0001F1F8 美国6"
+  - "\U0001F1FA\U0001F1F8 美国7"
+  - "\U0001F1FA\U0001F1F8 美国8"
+  - "\U0001F1FA\U0001F1F8 美国9"
+  - "\U0001F1FA\U0001F1F8 美国10"
+  - "\U0001F1FA\U0001F1F8 美国11"
+  - "\U0001F1FA\U0001F1F8 美国12"
+  - "\U0001F1FA\U0001F1F8 美国13"
+  - "\U0001F1FA\U0001F1F8 美国14"
+  - "\U0001F1FA\U0001F1F8 美国15"
+  - "\U0001F1FA\U0001F1F8 美国16"
+  url: http://1.1.1.1
+  interval: 3600
+- name: "\U0001F4A0 最低延迟"
+  type: url-test
+  proxies:
+  - "\U0001F1F8\U0001F1EC 新加坡1"
+  - "\U0001F1F8\U0001F1EC 新加坡2"
+  - "\U0001F1F8\U0001F1EC 新加坡3"
+  - "\U0001F1F8\U0001F1EC 新加坡4"
+  - "\U0001F1F8\U0001F1EC 新加坡5"
+  - "\U0001F1F8\U0001F1EC 新加坡6"
+  - "\U0001F1EF\U0001F1F5 日本1"
+  - "\U0001F1EF\U0001F1F5 日本2"
+  - "\U0001F1EF\U0001F1F5 日本3"
+  - "\U0001F1EF\U0001F1F5 日本4"
+  - "\U0001F1EF\U0001F1F5 日本5"
+  - "\U0001F1EF\U0001F1F5 日本6"
+  - "\U0001F1FA\U0001F1F8 美国2"
+  url: http://1.1.1.1
+  interval: 3600
+rules:
+- IP-CIDR,127.0.0.0/8,DIRECT
+- IP-CIDR,172.16.0.0/12,DIRECT
+- IP-CIDR,192.168.0.0/16,DIRECT
+- IP-CIDR,10.0.0.0/8,DIRECT
+- IP-CIDR,17.0.0.0/8,DIRECT
+- IP-CIDR,100.64.0.0/10,DIRECT
+- IP-CIDR,224.0.0.0/4,DIRECT
+- IP-CIDR6,fe80::/10,DIRECT
+- DOMAIN-SUFFIX,xship.top,✨ 星链Starlink
+- DOMAIN-SUFFIX,2513142.xyz,DIRECT
+- DOMAIN-SUFFIX,spaceship.com,DIRECT
+- DOMAIN-SUFFIX,itdog.cn,✨ 星链Starlink
+- DOMAIN-SUFFIX,cn,DIRECT
+- DOMAIN-KEYWORD,-cn,DIRECT
+- DOMAIN-SUFFIX,local,DIRECT
+- DOMAIN,fastly-download.epicgames.com,DIRECT
+- DOMAIN,epicgames-download1.akamaized.net,DIRECT
+- DOMAIN,steamcdn-a.akamaihd.net,DIRECT
+- DOMAIN-SUFFIX,steamserver.net,DIRECT
+- DOMAIN-SUFFIX,cm.steampowered.com,DIRECT
+- IP-CIDR,91.108.4.0/22,✨ 星链Starlink,no-resolve
+- IP-CIDR,91.108.8.0/21,✨ 星链Starlink,no-resolve
+- IP-CIDR,91.108.16.0/22,✨ 星链Starlink,no-resolve
+- IP-CIDR,91.108.56.0/22,✨ 星链Starlink,no-resolve
+- IP-CIDR,149.154.160.0/20,✨ 星链Starlink,no-resolve
+- IP-CIDR6,2001:67c:4e8::/48,✨ 星链Starlink,no-resolve
+- IP-CIDR6,2001:b28:f23d::/48,✨ 星链Starlink,no-resolve
+- IP-CIDR6,2001:b28:f23f::/48,✨ 星链Starlink,no-resolve
+- GEOIP,CN,DIRECT
+- MATCH,✨ 星链Starlink
